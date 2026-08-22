@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loko</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=IM+Fell+English:ital@0;1&family=Source+Serif+4:ital,wght@0,300;1,300;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* ===== RESET ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ===== VARIABLES ===== */
+:root {
+  --noir:    #0a0908;
+  --violet:  #141210;
+  --magenta: #c8860a;
+  --cyan:    #e8a020;
+  --or:      #d4980e;
+  --creme:   #e8e0d0;
+  --gris:    #7a7268;
+}
+
+/* ===== BASE ===== */
+html { scroll-behavior: smooth; }
+body {
+  background: var(--noir);
+  color: var(--creme);
+  font-family: 'Source Serif 4', Georgia, serif;
+  overflow-x: hidden;
+  cursor: auto;
+}
+
+/* ===== CURSEUR ===== */
+
+
+
+/* ===== GRAIN ===== */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+  opacity: .04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ===== SEPARATEUR ===== */
+.sep {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--violet), var(--magenta), var(--cyan), transparent);
+  opacity: .4;
+}
+
+/* ===== NAV ===== */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 6vw;
+  background: linear-gradient(to bottom, rgba(10,9,8,.97), transparent);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: .8rem;
+  text-decoration: none;
+}
+.nav-logo img {
+  height: 34px;
+  filter: brightness(0) invert(1);
+  opacity: .88;
+}
+.nav-logo-sep { width: 1px; height: 20px; background: rgba(255,255,255,.15); }
+.nav-logo-sub {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .58rem; letter-spacing: .25em;
+  text-transform: uppercase; color: var(--gris);
+}
+.nav-links { list-style: none; display: flex; gap: 2rem; }
+.nav-links a {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .7rem; letter-spacing: .22em;
+  text-transform: uppercase; color: var(--gris);
+  text-decoration: none; transition: color .2s;
+}
+.nav-links a:hover { color: var(--cyan); }
+.lang-btns { display: flex; gap: .4rem; }
+.lang-btn {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .62rem; letter-spacing: .15em; text-transform: uppercase;
+  background: none; border: 1px solid transparent;
+  color: var(--gris); padding: .2rem .5rem;
+  cursor: pointer; transition: all .2s;
+}
+.lang-btn.actif { border-color: var(--cyan); color: var(--cyan); }
+
+/* ===== HERO ===== */
+#hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  text-align: center;
+  position: relative; overflow: hidden;
+  padding: 8rem 6vw 5rem;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 70% 70% at 20% 40%, rgba(139,34,0,.25), transparent 65%),
+    radial-gradient(ellipse 50% 60% at 80% 60%, rgba(139,34,0,.25), transparent 60%),
+    radial-gradient(ellipse 40% 40% at 60% 20%, rgba(200,134,10,.08), transparent 55%),
+    var(--noir);
+}
+.orbe {
+  position: absolute; border-radius: 50%;
+  filter: blur(80px); pointer-events: none;
+  animation: flotter 9s ease-in-out infinite alternate;
+}
+.orbe-1 { width: 400px; height: 400px; background: rgba(200,134,10,.2); top: -100px; left: -100px; }
+.orbe-2 { width: 300px; height: 300px; background: rgba(139,34,0,.3); bottom: -80px; right: -60px; animation-duration: 11s; animation-delay: -3s; }
+.orbe-3 { width: 200px; height: 200px; background: rgba(200,134,10,.12); top: 40%; right: 10%; animation-duration: 7s; animation-delay: -5s; }
+@keyframes flotter {
+  from { transform: translate(0,0) scale(1); }
+  to   { transform: translate(30px,40px) scale(1.1); }
+}
+.hero-tag {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .7rem; letter-spacing: .35em;
+  text-transform: uppercase; color: var(--cyan);
+  margin-bottom: 1.2rem; position: relative; z-index: 2;
+  opacity: 0; animation: fadeup 1s .1s forwards;
+}
+#hero h1 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  font-weight: 700; line-height: 1.08;
+  position: relative; z-index: 2;
+  opacity: 0; animation: fadeup 1s .3s forwards;
+}
+#hero h1 em.m { color: var(--magenta); font-style: normal; }
+#hero h1 em.c { color: var(--cyan); font-style: normal; }
+.hero-div {
+  width: 180px; height: 1px; margin: .8rem auto;
+  background: linear-gradient(to right, transparent, var(--magenta), var(--cyan), transparent);
+  position: relative; z-index: 2;
+  opacity: 0; animation: fadeup 1s .5s forwards;
+}
+.hero-sub {
+  font-style: italic; font-size: clamp(1rem, 2vw, 1.2rem);
+  color: var(--gris); max-width: 480px; line-height: 1.75;
+  position: relative; z-index: 2;
+  opacity: 0; animation: fadeup 1s .7s forwards;
+}
+.hero-cta {
+  margin-top: 2.8rem; position: relative; z-index: 2;
+  opacity: 0; animation: fadeup 1s .9s forwards;
+}
+@keyframes fadeup {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.btn-primary {
+  display: inline-block; padding: .9rem 2.8rem;
+  background: linear-gradient(135deg, var(--violet), var(--magenta));
+  color: var(--creme); text-decoration: none;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .75rem; letter-spacing: .25em; text-transform: uppercase;
+  transition: transform .2s, box-shadow .2s;
+  box-shadow: 0 0 30px rgba(139,34,0,.3);
+  position: relative; overflow: hidden;
+}
+.btn-primary::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, var(--magenta), var(--cyan));
+  opacity: 0; transition: opacity .3s;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 50px rgba(200,134,10,.3); }
+.btn-primary:hover::before { opacity: 1; }
+.btn-primary span { position: relative; z-index: 1; }
+
+/* ===== SECTIONS ===== */
+.section { padding: 7rem 6vw; }
+.section-titre {
+  text-align: center; margin-bottom: 5rem;
+}
+.section-titre h2 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 400; margin-bottom: .8rem;
+}
+.section-titre h2 .hl { color: var(--cyan); }
+.section-titre p { font-style: italic; color: var(--gris); font-size: 1.05rem; }
+
+/* ===== OEUVRE ===== */
+.oeuvre {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: start; margin-bottom: 8rem;
+  opacity: 0; transform: translateY(30px);
+  transition: opacity .8s, transform .8s;
+}
+.oeuvre.visible { opacity: 1; transform: translateY(0); }
+.oeuvre.inverse { direction: rtl; }
+.oeuvre.inverse > * { direction: ltr; }
+
+/* ===== SLIDESHOW 9:16 ===== */
+.slideshow { position: relative; }
+.slide-frame {
+  width: 100%; aspect-ratio: 9/16;
+  position: relative; overflow: hidden;
+  background: #141210;
+  border: 1px solid rgba(255,255,255,.07);
+}
+/* Coins décoratifs */
+.slide-frame::before {
+  content: ''; position: absolute; top: 0; left: 0;
+  width: 26px; height: 26px; z-index: 4; pointer-events: none;
+  border-top: 2px solid var(--cyan); border-left: 2px solid var(--cyan);
+}
+.slide-frame::after {
+  content: ''; position: absolute; bottom: 0; right: 0;
+  width: 26px; height: 26px; z-index: 4; pointer-events: none;
+  border-bottom: 2px solid var(--magenta); border-right: 2px solid var(--magenta);
+}
+/* Slides */
+.slide {
+  position: absolute; inset: 0;
+  opacity: 0; transition: opacity .45s;
+  display: flex; align-items: center; justify-content: center;
+}
+.slide.on { opacity: 1; }
+.slide video {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.slide .ph {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Josefin Sans', sans-serif; font-size: .65rem;
+  letter-spacing: .15em; text-transform: uppercase; color: var(--gris);
+}
+/* Watermark */
+.wm {
+  position: absolute; bottom: 14px; right: 56px;
+  z-index: 5; pointer-events: none;
+  height: 28px;
+  filter: brightness(0) invert(1);
+  opacity: .38;
+}
+/* Bouton sourdine */
+.mute-btn {
+  position: absolute; bottom: 12px; right: 12px; z-index: 6;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(10,9,8,.8);
+  border: 1px solid rgba(200,134,10,.35);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: background .2s, border-color .2s;
+}
+.mute-btn svg { width: 15px; height: 15px; fill: var(--cyan); }
+/* Dots */
+.slide-dots {
+  position: absolute; bottom: 10px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; gap: 5px; z-index: 5;
+}
+.slide-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: rgba(255,255,255,.3); cursor: pointer;
+  transition: background .3s;
+}
+.slide-dot.on { background: var(--cyan); }
+/* Miniatures */
+.minis {
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  gap: 3px; margin-top: 3px;
+}
+.mini {
+  aspect-ratio: 9/16; overflow: hidden; cursor: pointer;
+  border: 1.5px solid transparent; transition: border-color .2s;
+}
+.mini.on { border-color: var(--magenta); }
+.mini:not(.on):hover { border-color: var(--cyan); }
+.mini-in {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 3px;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .45rem; letter-spacing: .07em;
+  text-transform: uppercase; color: var(--gris);
+}
+.mini-in .ico { font-size: .75rem; color: var(--cyan); }
+
+/* Fonds placeholder toile 1 */
+.t1v1 { background: radial-gradient(ellipse at 50% 80%, #2a1000, #09080d); }
+.t1v2 { background: radial-gradient(ellipse at 50% 20%, #2a0e00, #09080d); }
+.t1p1 { background: linear-gradient(155deg, #1a0e04, #3d2800); }
+.t1p2 { background: linear-gradient(155deg, #200a00, #4a1800); }
+.t1p3 { background: linear-gradient(155deg, #0a1a2a, #2a1800); }
+/* Fonds placeholder toile 2 */
+.t2v1 { background: radial-gradient(ellipse at 50% 80%, #0a2a2a, #09080d); }
+.t2v2 { background: radial-gradient(ellipse at 50% 20%, #0a1a2a, #09080d); }
+.t2p1 { background: linear-gradient(155deg, #001a1a, #004040); }
+.t2p2 { background: linear-gradient(155deg, #001a00, #003a1a); }
+.t2p3 { background: linear-gradient(155deg, #120600, #180800); }
+
+/* ===== TEXTE OEUVRE ===== */
+.oeuvre-num {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .62rem; letter-spacing: .4em;
+  text-transform: uppercase; color: var(--magenta);
+  margin-bottom: 1rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+.oeuvre-num::after {
+  content: ''; flex: 1; height: 1px;
+  background: linear-gradient(to right, var(--magenta), transparent);
+}
+.oeuvre-titre {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-weight: 400; line-height: 1.15; margin-bottom: .5rem;
+}
+.oeuvre-sous {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .68rem; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--gris);
+  margin-bottom: 1.8rem;
+}
+.scenario {
+  font-style:italic;font-size:1.3rem;line-height:1.95;
+  font-family:'Source Serif 4',Georgia,serif;
+  color:#c8bfaa;margin-bottom:2rem;
+  padding-left:1.5rem;
+  border-left:3px solid var(--magenta);
+  position:relative;
+}
+.scenario::before {
+  content:'"';font-size:5rem;
+  color:rgba(200,134,10,.2);
+  position:absolute;top:-.8rem;left:-.2rem;
+  font-family:'Source Serif 4',serif;line-height:1;
+}
+.specs { display: flex; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.spec { display: flex; flex-direction: column; gap: .2rem; }
+.spec-lbl {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .58rem; letter-spacing: .22em;
+  text-transform: uppercase; color: var(--gris);
+}
+.spec-val { font-size: .95rem; color: var(--creme); }
+.spec-val.dispo { color: var(--cyan); }
+.oeuvre-pied {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+.prix-bloc .prix {
+  font-family: 'Cinzel Decorative', serif; font-size: 1.8rem;
+  background: linear-gradient(135deg, var(--or), var(--magenta));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.prix-bloc .devise {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .62rem; letter-spacing: .18em; color: var(--gris);
+}
+.btn-achat {
+  display: inline-block; padding: .8rem 2rem;
+  background: transparent; border: 1px solid var(--magenta);
+  color: var(--magenta); cursor: pointer; text-decoration: none;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .68rem; letter-spacing: .2em; text-transform: uppercase;
+  transition: background .3s, color .3s, box-shadow .3s;
+}
+.btn-achat:hover {
+  background: var(--magenta); color: var(--noir);
+  box-shadow: 0 0 28px rgba(139,34,0,.4);
+}
+
+/* ===== A PROPOS ===== */
+#apropos {
+  background: linear-gradient(to bottom, var(--noir), #141210, var(--noir));
+  border-top: 1px solid rgba(200,134,10,.15);
+  border-bottom: 1px solid rgba(200,134,10,.15);
+}
+.apropos-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 6rem; align-items: center;
+}
+.apropos-texte h2 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  font-weight: 400; margin-bottom: 1.5rem;
+}
+.apropos-texte p {
+  font-style: italic; color: #a09070;
+  line-height: 1.85; font-size: 1rem; margin-bottom: 1rem;
+}
+.apropos-sig-wrap {
+  margin-top: 2rem; display: flex; align-items: center; gap: 1.5rem;
+}
+.apropos-sig-wrap img {
+  width: 170px; filter: brightness(0) invert(1); opacity: .85;
+}
+.sig-lbl {
+  font-family: 'Josefin Sans', sans-serif; font-size: .58rem;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--gris);
+  border-left: 1px solid rgba(255,255,255,.1); padding-left: 1.2rem;
+}
+.apropos-visuel {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 1; position: relative;
+}
+/* Signature ghost arrière-plan */
+.apropos-sig-ghost {
+  position: absolute;
+  width: 380px;
+  filter: brightness(0) invert(1);
+  opacity: .06;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Orbite 1 — cyan, grande */
+.orbite-1 {
+  position: absolute;
+  width: 240px; height: 240px;
+  border-radius: 50%;
+  border: 1px solid rgba(200,134,10,.15);
+  animation: spin1 14s linear infinite;
+}
+/* Bille cyan sur orbite 1 */
+.orbite-1::before {
+  content: '';
+  position: absolute;
+  top: -6px; left: 50%; transform: translateX(-50%);
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffd060, var(--cyan));
+  box-shadow: 0 0 12px rgba(200,134,10,.6), 0 0 28px rgba(200,134,10,.25);
+}
+@keyframes spin1 { to { transform: rotate(360deg); } }
+
+/* Orbite 2 — magenta, petite, inclinée */
+.orbite-2 {
+  position: absolute;
+  width: 150px; height: 150px;
+  border-radius: 50%;
+  border: 1px solid rgba(139,34,0,.22);
+  animation: spin2 9s linear infinite reverse;
+  transform: rotate(55deg);
+}
+/* Bille magenta sur orbite 2 */
+.orbite-2::before {
+  content: '';
+  position: absolute;
+  top: -5px; left: 50%; transform: translateX(-50%);
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ff6030, var(--magenta));
+  box-shadow: 0 0 10px rgba(139,34,0,.8), 0 0 22px rgba(139,34,0,.35);
+}
+@keyframes spin2 { to { transform: rotate(360deg) rotate(55deg); } }
+
+/* ===== ARTISTES INVITES ===== */
+#artistes { background: linear-gradient(to bottom, var(--noir), #100a06, var(--noir)); }
+.artiste-card {
+  margin-bottom: 5rem;
+  opacity: 0; transform: translateY(25px);
+  transition: opacity .8s, transform .8s;
+}
+.artiste-card.visible { opacity: 1; transform: translateY(0); }
+.artiste-header { display: flex; align-items: center; gap: 1.4rem; margin-bottom: 1.8rem; }
+.artiste-avatar {
+  width: 58px; height: 58px; border-radius: 50%;
+  border: 2px solid var(--violet); flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cinzel Decorative', serif; font-size: 1.2rem; color: var(--cyan);
+  background: radial-gradient(circle, rgba(200,134,10,.2), var(--noir));
+}
+.artiste-nom { font-family: 'Cinzel Decorative', serif; font-size: 1.1rem; font-weight: 400; margin-bottom: .25rem; }
+.artiste-role {
+  font-family: 'Josefin Sans', sans-serif; font-size: .62rem;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--gris);
+}
+.artiste-desc { font-style: italic; color: #a09070; font-size: 1rem; line-height: 1.8; margin-bottom: 2rem; max-width: 680px; }
+.artiste-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 7px; }
+.artiste-toile {
+  aspect-ratio: 9/16; overflow: hidden; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.05);
+  position: relative; transition: border-color .25s, transform .2s;
+}
+.artiste-toile:hover { border-color: var(--cyan); transform: scale(1.02); z-index: 2; }
+.artiste-toile-in {
+  width: 100%; height: 100%;
+  display: flex; align-items: flex-end; justify-content: center;
+  padding-bottom: 10px;
+  font-family: 'Josefin Sans', sans-serif; font-size: .52rem;
+  letter-spacing: .09em; text-transform: uppercase;
+  color: rgba(255,255,255,.4); position: relative;
+  transition: color .2s;
+}
+.artiste-toile:hover .artiste-toile-in { color: rgba(255,255,255,.85); }
+.artiste-toile-in::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.55), transparent 50%);
+  pointer-events: none;
+}
+.at1 { background: linear-gradient(165deg, #1a2a0a, #3d6e1f); }
+.at2 { background: linear-gradient(165deg, #0a1a2a, #1f3d5a); }
+.at3 { background: linear-gradient(165deg, #2a1a0a, #6e3d1f); }
+.at4 { background: linear-gradient(165deg, #0a2a1a, #1f6e3d); }
+.at5 { background: linear-gradient(165deg, #200a00, #6e1f4a); }
+.at6 { background: linear-gradient(165deg, #1a0e04, #3a1200); }
+.at7 { background: linear-gradient(165deg, #2a2a0a, #6e6e1f); }
+.at8 { background: linear-gradient(165deg, #0a2a2a, #1f6e6e); }
+
+/* ===== CONTACT ===== */
+#contact { text-align: center; position: relative; overflow: hidden; }
+#contact::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 80% at 50% 50%, rgba(200,134,10,.15), transparent 70%);
+}
+#contact h2 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 400; position: relative; z-index: 2; margin-bottom: 1rem;
+}
+#contact h2 .c { color: var(--cyan); }
+.contact-sub {
+  font-style: italic; color: var(--gris); max-width: 480px;
+  margin: 0 auto 2.5rem; line-height: 1.7; position: relative; z-index: 2;
+}
+.contact-form { max-width: 560px; margin: 0 auto; position: relative; z-index: 2; text-align: left; }
+.form-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-row { margin-bottom: 1.1rem; }
+.form-row label {
+  display: block; margin-bottom: .45rem;
+  font-family: 'Josefin Sans', sans-serif; font-size: .62rem;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gris);
+}
+.form-row input, .form-row textarea {
+  width: 100%; padding: .85rem 1rem;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(200,134,10,.25);
+  color: var(--creme); font-family: 'IM Fell English', serif;
+  font-size: 1rem; outline: none; resize: none;
+  transition: border-color .2s, background .2s;
+}
+.form-row input:focus, .form-row textarea:focus {
+  border-color: var(--cyan); background: rgba(200,134,10,.03);
+}
+.form-row input::placeholder, .form-row textarea::placeholder {
+  color: var(--gris); font-style: italic;
+}
+.form-row textarea { height: 155px; }
+.cpt {
+  text-align: right; margin-top: .3rem;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .58rem; letter-spacing: .1em; color: var(--gris);
+}
+.cpt.rouge { color: var(--magenta); }
+.btn-envoyer {
+  width: 100%; padding: .95rem; margin-top: .5rem;
+  background: linear-gradient(135deg, var(--violet), var(--magenta));
+  color: var(--creme); border: none; cursor: pointer;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: .72rem; letter-spacing: .22em; text-transform: uppercase;
+  transition: opacity .3s, transform .2s;
+}
+.btn-envoyer:hover { opacity: .88; transform: translateY(-2px); }
+.form-ok {
+  display: none; text-align: center; padding: 2rem; max-width: 560px; margin: 0 auto;
+  border: 1px solid rgba(200,134,10,.25); background: rgba(200,134,10,.04);
+  position: relative; z-index: 2;
+}
+.form-ok .ico { font-size: 2.2rem; color: var(--cyan); margin-bottom: .8rem; }
+.form-ok p { font-style: italic; color: var(--gris); line-height: 1.7; }
+
+/* ===== FOOTER ===== */
+footer {
+  padding: 2.2rem 6vw;
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid rgba(255,255,255,.06); flex-wrap: wrap; gap: 1rem;
+}
+footer img { height: 26px; filter: brightness(0) invert(1); opacity: .18; }
+.footer-centre {
+  font-family: 'Josefin Sans', sans-serif; font-size: .6rem;
+  letter-spacing: .14em; text-transform: uppercase; color: #3a3020; text-align: center;
+}
+.footer-centre p + p { margin-top: .3rem; opacity: .6; font-size: .52rem; }
+
+/* ===== MODAL ===== */
+.modal-overlay {
+  position: fixed; inset: 0; z-index: 800;
+  background: rgba(0,0,0,.88);
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem; opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+.modal-overlay.on { opacity: 1; pointer-events: all; }
+.modal-box {
+  background: #1c1410; border: 1px solid rgba(255,255,255,.1);
+  max-width: 500px; width: 100%; padding: 3rem; position: relative;
+  transform: translateY(18px); transition: transform .3s;
+  box-shadow: 0 0 70px rgba(200,134,10,.25);
+}
+.modal-overlay.on .modal-box { transform: translateY(0); }
+.modal-box::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(to right, transparent, var(--violet), var(--magenta), var(--cyan), transparent);
+}
+.modal-close {
+  position: absolute; top: 1.1rem; right: 1.4rem;
+  background: none; border: none; color: var(--gris);
+  font-size: 1.3rem; cursor: pointer; transition: color .2s;
+}
+.modal-close:hover { color: var(--cyan); }
+.modal-titre { font-family: 'Cinzel Decorative', serif; font-size: 1.35rem; font-weight: 400; margin-bottom: .35rem; }
+.modal-sous {
+  font-family: 'Josefin Sans', sans-serif; font-size: .62rem;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--gris);
+  margin-bottom: 1.4rem;
+}
+.modal-body { color: #b0a890; line-height: 1.8; font-style: italic; margin-bottom: 1.2rem; }
+.modal-prix-txt {
+  display: block; margin-bottom: 2rem;
+  font-family: 'Cinzel Decorative', serif; font-size: 2rem;
+  background: linear-gradient(135deg, var(--or), var(--magenta));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.modal-box .btn-achat { width: 100%; text-align: center; padding: .95rem; }
+
+/* ===== LIGHTBOX ARTISTES ===== */
+.lb-overlay {
+  position: fixed; inset: 0; z-index: 850;
+  background: rgba(0,0,0,.9);
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem; opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+.lb-overlay.on { opacity: 1; pointer-events: all; }
+.lb-box {
+  background: #1c1410; border: 1px solid rgba(255,255,255,.1);
+  max-width: 440px; width: 100%; padding: 2.5rem; position: relative;
+  box-shadow: 0 0 70px rgba(200,134,10,.25);
+  transform: scale(.95); transition: transform .3s;
+}
+.lb-overlay.on .lb-box { transform: scale(1); }
+.lb-box::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(to right, transparent, var(--violet), var(--magenta), var(--cyan), transparent);
+}
+.lb-fermer {
+  position: absolute; top: 1.1rem; right: 1.4rem;
+  background: none; border: none; color: var(--gris);
+  font-size: 1.3rem; cursor: pointer;
+}
+.lb-fermer:hover { color: var(--cyan); }
+.lb-image-wrap { aspect-ratio: 9/16; max-height: 42vh; overflow: hidden; margin-bottom: 1.4rem; }
+.lb-image { width: 100%; height: 100%; }
+.lb-titre { font-family: 'Cinzel Decorative', serif; font-size: 1.25rem; font-weight: 400; margin-bottom: .3rem; }
+.lb-artiste { font-family: 'Josefin Sans', sans-serif; font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); margin-bottom: 1.2rem; }
+.lb-prix { display: block; margin-bottom: 1.5rem; font-family: 'Cinzel Decorative', serif; font-size: 1.75rem; background: linear-gradient(135deg, var(--or), var(--magenta)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.lb-nav { display: flex; gap: .7rem; }
+.lb-arrow { flex: 0 0 42px; height: 42px; background: rgba(200,134,10,.15); border: 1px solid rgba(200,134,10,.25); color: var(--creme); font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s; }
+.lb-arrow:hover { background: rgba(200,134,10,.35); }
+.lb-acheter { flex: 1; text-align: center; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 860px) {
+  /* Textes plus gros sur mobile */
+  .hero-sub { font-size: 1.2rem; }
+  .section-titre p { font-size: 1.1rem; }
+  .scenario { font-size: 1.35rem; line-height: 2.0; }
+  .oeuvre-sous { font-size: .85rem; }
+  .artiste-desc { font-size: 1.1rem; }
+  .apropos-texte p { font-size: 1.1rem; }
+  .contact-sub { font-size: 1.1rem; }
+  .spec-val { font-size: 1.05rem; }
+  .spec-lbl { font-size: .72rem; }
+  .devise { font-size: .75rem; }
+  .oeuvre { grid-template-columns: 1fr; gap: 2.5rem; }
+  .oeuvre.inverse { direction: ltr; }
+  .apropos-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .apropos-visuel { display: none; }
+  .artiste-grille { grid-template-columns: repeat(2, 1fr); }
+  .nav-links { display: none; }
+  .form-duo { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <img id="sig-nav" alt="Loko">
+    <span class="nav-logo-sep"></span>
+    <span class="nav-logo-sub" id="t-nav-sub">Peintures originales</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#galerie" id="t-nav-oeuvres">Œuvres</a></li>
+    <li><a href="#apropos" id="t-nav-artiste">Artiste</a></li>
+    <li><a href="#artistes" id="t-nav-galerie">Galerie</a></li>
+    <li><a href="#contact" id="t-nav-contact">Contact</a></li>
+  </ul>
+  <div class="lang-btns">
+    <button class="lang-btn actif" onclick="setLang('fr')">FR</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="orbe orbe-1"></div>
+  <div class="orbe orbe-2"></div>
+  <div class="orbe orbe-3"></div>
+  <p class="hero-tag" id="t-hero-tag">✦ Peintures originales ✦ Uniques au monde ✦</p>
+  <h1>
+    <span id="t-h1-prefix" style="display:inline">L'</span><em class="m" id="t-h1a">obscur</em><br>
+    <span id="t-h1b">révèle sa</span><br>
+    <em class="c" id="t-h1c">lumière.</em>
+  </h1>
+  <div class="hero-div"></div>
+  <p class="hero-sub" id="t-hero-sub">Des œuvres qui habitent les murs et hantent les esprits — chaque toile est un portail vers un univers qui n'existait pas avant.</p>
+  <div class="hero-cta">
+    <a href="#galerie" class="btn-primary"><span id="t-hero-cta">Entrer dans la galerie</span></a>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- GALERIE -->
+<section class="section" id="galerie">
+  <div class="section-titre">
+    <h2><span id="t-gal-h1">La</span> <span class="hl" id="t-gal-h2">Collection</span></h2>
+    <p id="t-gal-sous">Chaque toile vit — cadre, lumières et peinture fusionnent en une œuvre unique qui s'anime.</p>
+  </div>
+
+  <!-- TOILE 1 — 2 vidéos + 3 photos -->
+  <div class="oeuvre" id="oeuvre-1">
+    <div>
+      <div class="slideshow" data-id="1">
+        <div class="slide-frame">
+          <!-- Slide 0 : Vidéo 1 autoplay -->
+          <div class="slide on" data-i="0">
+            <iframe id="yt-t1v1" src="https://www.youtube.com/embed/E4oa_qkRYZ0?autoplay=1&mute=1&loop=1&playlist=E4oa_qkRYZ0&controls=0&rel=0&modestbranding=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen style="width:100%;height:100%;display:block"></iframe>
+          </div>
+          <!-- Slide 1 : Vidéo 2 -->
+          <div class="slide" data-i="1">
+            <div class="ph t1v2">Vidéo 2 — À venir</div>
+          </div>
+          <!-- Slide 2 : Photo 1 -->
+          <div class="slide" data-i="2">
+            <div class="ph t1p1" id="t-t1p1">Photo 1</div>
+          </div>
+          <!-- Slide 3 : Photo 2 -->
+          <div class="slide" data-i="3">
+            <div class="ph t1p2" id="t-t1p2">Photo 2</div>
+          </div>
+          <!-- Slide 4 : Photo 3 -->
+          <div class="slide" data-i="4">
+            <div class="ph t1p3" id="t-t1p3">Photo 3</div>
+          </div>
+          <!-- Watermark -->
+          <img class="wm sig-wm" alt="Loko">
+          <!-- Dots -->
+          <div class="slide-dots">
+            <div class="slide-dot on" onclick="allerSlide(1,0)"></div>
+            <div class="slide-dot" onclick="allerSlide(1,1)"></div>
+            <div class="slide-dot" onclick="allerSlide(1,2)"></div>
+            <div class="slide-dot" onclick="allerSlide(1,3)"></div>
+            <div class="slide-dot" onclick="allerSlide(1,4)"></div>
+          </div>
+        </div>
+        <!-- Miniatures : 2 vidéos + 3 photos -->
+        <div class="minis">
+          <div class="mini on" onclick="allerSlide(1,0)">
+            <div class="mini-in t1v1"><span class="ico">▶</span><span id="t-t1m0">Vidéo 1</span></div>
+          </div>
+          <div class="mini" onclick="allerSlide(1,1)">
+            <div class="mini-in t1v2"><span class="ico">▶</span><span id="t-t1m1">Vidéo 2</span></div>
+          </div>
+          <div class="mini" onclick="allerSlide(1,2)">
+            <div class="mini-in t1p1">1</div>
+          </div>
+          <div class="mini" onclick="allerSlide(1,3)">
+            <div class="mini-in t1p2">2</div>
+          </div>
+          <div class="mini" onclick="allerSlide(1,4)">
+            <div class="mini-in t1p3">3</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="oeuvre-num" id="t-o1-num">Œuvre 01</div>
+      <h2 class="oeuvre-titre">Tashkaya</h2>
+      <p class="oeuvre-sous" id="t-o1-sous">Acrylique · 60 × 143 cm · 2025</p>
+      <p class="scenario" id="t-o1-sc">Tashkaya était l'orignal le plus majestueux de la forêt, mais chaque hiver, ses bois tombaient, et avec eux, son prestige. Un soir de pleine lune d'automne, le grand cervidé implorait les esprits de l'aider à garder son panache pour être admiré de tous, même l'hiver. Maskowan, un esprit malin et démon oublié, apparut devant Tashkaya. Il lui offrit un pacte : conserver ses bois pour l'éternité, été comme hiver, en échange d'un petit service qu'il devait respecter, sans quoi Tashkaya devrait lui donner son âme. Le grand orignal accepta sans hésiter. Maskowan lui avait donné des bois éternels. Ils ne tomberaient plus jamais, certes, mais ces bois deviendraient sa malédiction. L'ombre de ce marché cachait une horreur : il devait traquer les âmes perdues en forêt les soirs de pleine lune et les sodomiser, peu importe l'espèce, pour le plaisir sadique de Maskowan, sans quoi il perdrait son âme. Et Tashkaya, qui était le roi de la forêt, jalousé de tous, envié de tous, devint du jour au lendemain l'objet du dégoût de tous.</p>
+      <div class="specs">
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-tech1">Technique</span>
+          <span class="spec-val" id="t-o1-tech">Acrylique</span>
+        </div>
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-fmt1">Format</span>
+          <span class="spec-val">60 × 143 cm</span>
+        </div>
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-sup1">Support</span>
+          <span class="spec-val" id="t-o1-sup">Toile de coton recyclée</span>
+        </div>
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-dispo1">Disponibilité</span>
+          <span class="spec-val dispo" id="t-o1-dispo">✦ Disponible</span>
+        </div>
+      </div>
+      <div class="oeuvre-pied">
+        <div class="prix-bloc">
+          <div class="prix">2 450 $</div>
+          <div class="devise" id="t-o1-devise">CAD · Livraison incluse au Québec</div>
+        </div>
+        <button class="btn-achat" id="t-o1-achat" onclick="ouvrirModal('m1')">Acquérir</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOILE 2 — 2 vidéos + 3 photos -->
+  <div class="oeuvre inverse" id="oeuvre-2">
+    <div>
+      <div class="slideshow" data-id="2">
+        <div class="slide-frame">
+          <div class="slide on" data-i="0">
+            <iframe id="yt-t2v1" src="https://www.youtube.com/embed/2RpENniIK1s?autoplay=1&mute=1&loop=1&playlist=2RpENniIK1s&controls=0&rel=0&modestbranding=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen style="width:100%;height:100%;display:block"></iframe>
+          </div>
+          <div class="slide" data-i="1">
+            <div class="ph t2v2">Vidéo 2 — À venir</div>
+          </div>
+          <div class="slide" data-i="2"><div class="ph t2p1" id="t-t2p1">Photo 1</div></div>
+          <div class="slide" data-i="3"><div class="ph t2p2" id="t-t2p2">Photo 2</div></div>
+          <div class="slide" data-i="4"><div class="ph t2p3" id="t-t2p3">Photo 3</div></div>
+          <img class="wm sig-wm" alt="Loko">
+          <div class="slide-dots">
+            <div class="slide-dot on" onclick="allerSlide(2,0)"></div>
+            <div class="slide-dot" onclick="allerSlide(2,1)"></div>
+            <div class="slide-dot" onclick="allerSlide(2,2)"></div>
+            <div class="slide-dot" onclick="allerSlide(2,3)"></div>
+            <div class="slide-dot" onclick="allerSlide(2,4)"></div>
+          </div>
+        </div>
+        <div class="minis">
+          <div class="mini on" onclick="allerSlide(2,0)">
+            <div class="mini-in t2v1"><span class="ico">▶</span><span id="t-t2m0">Vidéo 1</span></div>
+          </div>
+          <div class="mini" onclick="allerSlide(2,1)">
+            <div class="mini-in t2v2"><span class="ico">▶</span><span id="t-t2m1">Vidéo 2</span></div>
+          </div>
+          <div class="mini" onclick="allerSlide(2,2)"><div class="mini-in t2p1">1</div></div>
+          <div class="mini" onclick="allerSlide(2,3)"><div class="mini-in t2p2">2</div></div>
+          <div class="mini" onclick="allerSlide(2,4)"><div class="mini-in t2p3">3</div></div>
+        </div>
+      </div>
+
+    </div>
+    <div>
+      <div class="oeuvre-num" id="t-o2-num">Œuvre 02</div>
+      <h2 class="oeuvre-titre">Ragnar Skullbreaker</h2>
+      <p class="oeuvre-sous" id="t-o2-sous">Acrylique · 66 × 126 cm · 2026</p>
+      <p class="scenario" id="t-o2-sc">Ragnar Skullbreaker régnait sur les terres du Nord comme une tempête de fer et de sang. Les corbeaux suivaient ses colonnes — jamais affamés, toujours repus. Mais l'orgueil est un ver qui mange de l'intérieur. Quand les guerres se taisaient, il saisissait sa tagelharpa — il était talentueux et innovateur, mais ce n'était pas assez, et tuait quiconque osait en jouer mieux que lui. Ragnar n'acceptait pas d'être deuxième. Ni au combat. Ni en musique. Le jour où une lame traître l'emporta, il se présenta au Valhalla, la tête haute. Odin lui tourna le dos. «Tu as tué par orgueil, pas pour la gloire. Les lâches n'entrent pas ici.» La déesse Hel l'attendait, souriante dans le rouge du feu. Elle lui forgea dans les profondeurs de Helheim un instrument qu'on appelle une guitare — noire comme le charbon, aux cordes tranchantes comme des rasoirs. Depuis ce jour, Ragnar joue de cette guitare alimentée par la foudre, jour et nuit, et ce pour l'éternité. Ses doigts saignent, les cordes hurlent, et les âmes damnées n'ont pas même la mort pour échapper à cette musique — la musique du diable que les mortels appellent, le death metal.</p>
+      <div class="specs">
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-tech2">Technique</span>
+          <span class="spec-val" id="t-o2-tech">Acrylique</span>
+        </div>
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-fmt2">Format</span>
+          <span class="spec-val">50 × 70 cm</span>
+        </div>
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-sup2">Support</span>
+          <span class="spec-val" id="t-o2-sup">Toile de récupération</span>
+        </div>
+        <div class="spec">
+          <span class="spec-lbl" id="t-lbl-dispo2">Disponibilité</span>
+          <span class="spec-val dispo" id="t-o2-dispo">✦ Disponible</span>
+        </div>
+      </div>
+      <div class="oeuvre-pied">
+        <div class="prix-bloc">
+          <div class="prix">2 750 $</div>
+          <div class="devise" id="t-o2-devise">CAD · Livraison incluse au Québec</div>
+        </div>
+        <button class="btn-achat" id="t-o2-achat" onclick="ouvrirModal('m2')">Acquérir</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- A PROPOS -->
+<section class="section" id="apropos">
+  <div class="apropos-grid">
+    <div>
+      <h2 id="t-ap-titre">L'artiste derrière le nom</h2>
+      <p id="t-ap-p1">Établi au Québec. Depuis toujours, Loko est habité par l'amour de la lumière et de toutes les couleurs, des feux d'artifice aux enseignes au néon de théâtre. Artiste québécois autodidacte, il puise dans cette imagination débordante que ses professeurs lui reprochaient étant jeune.</p>
+      <p id="t-ap-p2">Sa peinture naît d'un scénario — étrange, audacieux, parfois franchement gore ou érotique — parce que pour lui, une œuvre sans histoire n'est qu'une image. Le standard et le politiquement correct n'ont pas leur place dans son univers. Loko conçoit pour chacune de ses œuvres un cadre fait main et un jeu de lumière qu'il programme lui-même. La lumière devient partie intégrante de la toile : elle la révèle, la transforme, lui donne vie. De cette dualité naît le nom de son univers : L'obscur révèle sa lumière. Loko travaille également à partir de vieilles toiles récupérées — pourquoi jeter quand on peut récupérer. Peinture, structure et lumière forment alors un tout indissociable.</p>
+      <div class="apropos-sig-wrap">
+        <img id="sig-ap" alt="Loko">
+        <div class="sig-lbl" id="t-ap-sig-lbl">Signature originale<br>de l'artiste</div>
+      </div>
+    </div>
+    <div class="apropos-visuel">
+      <!-- Signature en ghost derrière -->
+      <img class="apropos-sig-ghost" id="sig-ap-centre" alt="">
+      <!-- Orbite 1 : grande, cyan -->
+      <div class="orbite-1"></div>
+      <!-- Orbite 2 : petite, magenta, angle différent -->
+      <div class="orbite-2"></div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ARTISTES -->
+<section class="section" id="artistes">
+  <div class="section-titre">
+    <h2><span id="t-art-h1">Autres</span> <span class="hl" id="t-art-h2">Artistes</span></h2>
+    <p id="t-art-sous">Des créateurs partageant le même souffle — présentés avec fierté.</p>
+  </div>
+
+  <div class="artiste-card" id="ac-1">
+    <div class="artiste-header">
+      <div class="artiste-avatar">V</div>
+      <div>
+        <div class="artiste-nom">Viviane Lahaeye</div>
+        <div class="artiste-role" id="t-a1-role">Peinture · Oka, Québec</div>
+      </div>
+    </div>
+    <p class="artiste-desc" id="t-a1-desc">Née à Paris, elle pose ses valises au Canada dans les années 70 et choisit d'y rester, charmée par les grands espaces et les muscle cars. Depuis sa retraite, chaque idée, chaque pensée, chaque inspiration se transforme en toile. Établie à Oka, elle peint les grands espaces de sa terre d'adoption sans jamais oublier son Paris natal.</p>
+    <div class="artiste-grille">
+      <div class="artiste-toile" onclick="ouvrirLb(0)"><div class="artiste-toile-in at1"><span id="t-lb0">Série Ombre I</span></div></div>
+      <div class="artiste-toile" onclick="ouvrirLb(1)"><div class="artiste-toile-in at2"><span id="t-lb1">Série Ombre II</span></div></div>
+      <div class="artiste-toile" onclick="ouvrirLb(2)"><div class="artiste-toile-in at3"><span id="t-lb2">Forêt Inversée</span></div></div>
+      <div class="artiste-toile" onclick="ouvrirLb(3)"><div class="artiste-toile-in at4"><span id="t-lb3">Racines</span></div></div>
+    </div>
+  </div>
+
+  <div class="artiste-card" id="ac-2" style="display:none">
+    <div class="artiste-header">
+      <div class="artiste-avatar">K</div>
+      <div>
+        <div class="artiste-nom">Kael Durocher</div>
+        <div class="artiste-role" id="t-a2-role">Techniques mixtes · Laval, Québec</div>
+      </div>
+    </div>
+    <p class="artiste-desc" id="t-a2-desc">Kael combine la peinture acrylique, le collage et l'encre de chine pour créer des univers qui parlent de mémoire collective et de perte. Ses tons sourds cachent toujours un détail incandescent qu'on découvre en s'approchant.</p>
+    <div class="artiste-grille">
+      <div class="artiste-toile" onclick="ouvrirLb(4)"><div class="artiste-toile-in at5"><span id="t-lb4">Amnésie Rose</span></div></div>
+      <div class="artiste-toile" onclick="ouvrirLb(5)"><div class="artiste-toile-in at6"><span id="t-lb5">Violet Perdu</span></div></div>
+      <div class="artiste-toile" onclick="ouvrirLb(6)"><div class="artiste-toile-in at7"><span id="t-lb6">Or Brûlé</span></div></div>
+      <div class="artiste-toile" onclick="ouvrirLb(7)"><div class="artiste-toile-in at8"><span id="t-lb7">Cyan Froid</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <h2>
+    <span id="t-ct-h1">Une œuvre vous</span>
+    <span class="c" id="t-ct-h2"> appelle</span>&nbsp;?
+  </h2>
+  <p class="contact-sub" id="t-ct-sub">Commandes personnalisées acceptées. Écrivez à Loko directement — chaque message reçoit une réponse.</p>
+  <div class="contact-form" id="contact-form">
+    <div class="form-duo">
+      <div class="form-row">
+        <label for="f-nom" id="t-lbl-nom">Votre nom</label>
+        <input type="text" id="f-nom" maxlength="80" placeholder="Marie Tremblay">
+      </div>
+      <div class="form-row">
+        <label for="f-email" id="t-lbl-email">Courriel</label>
+        <input type="email" id="f-email" placeholder="marie@exemple.com">
+      </div>
+    </div>
+    <div class="form-row">
+      <label for="f-msg" id="t-lbl-msg">Votre message</label>
+      <textarea id="f-msg" maxlength="1000" oninput="majCpt()" placeholder="Parlez-moi de la toile qui vous intéresse…"></textarea>
+      <div class="cpt" id="cpt">0 / 1000</div>
+    </div>
+    <button class="btn-envoyer" id="t-btn-envoyer" onclick="envoyer()">Envoyer le message</button>
+  </div>
+  <div class="form-ok" id="form-ok">
+    <div class="ico">✦</div>
+    <p id="t-form-ok">Message envoyé — merci. Loko vous répondra sous peu.</p>
+  </div>
+</section>
+
+<footer>
+  
+  <div class="footer-centre">
+    <p id="t-ft-copy">© 2025 — Loko · Saint-Eustache, Québec</p>
+    <p id="t-ft-sub">Toutes les œuvres sont originales et uniques</p>
+  </div>
+  
+</footer>
+
+<!-- MODAL LOKO TOILE 1 -->
+<div class="modal-overlay" id="m1">
+  <div class="modal-box">
+    <button class="modal-close" onclick="fermerModal('m1')">✕</button>
+    <div class="modal-titre">Tashkaya</div>
+    <div class="modal-sous" id="t-m1-sous">Acrylique · 60 × 143 cm</div>
+    <p class="modal-body" id="t-m1-body">Pièce unique signée par Loko. Certificat d'authenticité inclus. Livraison gratuite au Québec.</p>
+    <span class="modal-prix-txt">2 450 $ CAD</span>
+    <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=votre@email.com&item_name=Tashkaya+(Loko)&amount=2450&currency_code=CAD"
+       class="btn-achat" id="t-m1-btn" target="_blank">Payer avec PayPal</a>
+  </div>
+</div>
+
+<!-- MODAL LOKO TOILE 2 -->
+<div class="modal-overlay" id="m2">
+  <div class="modal-box">
+    <button class="modal-close" onclick="fermerModal('m2')">✕</button>
+    <div class="modal-titre">Ragnar Skullbreaker</div>
+    <div class="modal-sous" id="t-m2-sous">Acrylique · 66 × 126 cm</div>
+    <p class="modal-body" id="t-m2-body">Pièce unique signée par Loko. Certificat d'authenticité inclus. Livraison gratuite au Québec.</p>
+    <span class="modal-prix-txt">2 750 $ CAD</span>
+    <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=votre@email.com&item_name=Ragnar+Skullbreaker+(Loko)&amount=2750&currency_code=CAD"
+       class="btn-achat" id="t-m2-btn" target="_blank">Payer avec PayPal</a>
+  </div>
+</div>
+
+<!-- LIGHTBOX ARTISTES -->
+<div class="lb-overlay" id="lb">
+  <div class="lb-box">
+    <button class="lb-fermer" onclick="fermerLb()">✕</button>
+    <div class="lb-image-wrap">
+      <div class="lb-image" id="lb-image"></div>
+    </div>
+    <div class="lb-titre" id="lb-titre"></div>
+    <div class="lb-artiste" id="lb-artiste"></div>
+    <span class="lb-prix" id="lb-prix"></span>
+    <div class="lb-nav">
+      <button class="lb-arrow" onclick="navLb(-1)">&#8249;</button>
+      <a class="btn-achat lb-acheter" id="lb-acheter" href="#" target="_blank"></a>
+      <button class="lb-arrow" onclick="navLb(1)">&#8250;</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ======================================================
+// SIGNATURE — injectée dans tous les éléments concernés
+// ======================================================
+const SIG_SRC = "data:image/png;base64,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";
+document.querySelectorAll('#sig-nav, .sig-wm, #sig-ap, #sig-ap-centre').forEach(el => {
+  el.src = SIG_SRC;
+});
+
+// Curseur standard du navigateur
+
+// ======================================================
+// SCROLL REVEAL
+// ======================================================
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.oeuvre, .artiste-card').forEach(el => revealObs.observe(el));
+
+// ======================================================
+// ICÔNES SOURDINE
+// ======================================================
+const I_MUTE = '<path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>';
+const I_SON  = '<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>';
+document.querySelectorAll('.mute-btn svg').forEach(svg => { svg.innerHTML = I_MUTE; });
+
+function toggleMute(vidId, btn) {
+  const vid = document.getElementById(vidId);
+  const svg = btn.querySelector('svg');
+  if (vid.muted) {
+    vid.muted = false;
+    svg.innerHTML = I_SON;
+    btn.style.borderColor = 'var(--magenta)';
+    svg.style.fill = 'var(--magenta)';
+  } else {
+    vid.muted = true;
+    svg.innerHTML = I_MUTE;
+    btn.style.borderColor = 'rgba(200,134,10,.35)';
+    svg.style.fill = 'var(--cyan)';
+  }
+}
+
+// ======================================================
+// SLIDESHOW
+// ======================================================
+function allerSlide(id, idx) {
+  const ss = document.querySelector('.slideshow[data-id="' + id + '"]');
+  ss.querySelectorAll('.slide').forEach((s, i) => {
+    const actif = i === idx;
+    s.classList.toggle('on', actif);
+    const v = s.querySelector('video');
+    if (v) { actif ? v.play() : v.pause(); }
+  });
+  ss.querySelectorAll('.slide-dot').forEach((d, i) => d.classList.toggle('on', i === idx));
+  ss.querySelectorAll('.mini').forEach((m, i) => m.classList.toggle('on', i === idx));
+}
+
+// ======================================================
+// DONNÉES ARTISTES INVITÉS
+// ======================================================
+const ARTISTES_DATA = [
+  { fr: 'Série Ombre I',   en: 'Shadow Series I',   artiste: 'Mara Solenne',  prix: 950,  css: 'at1' },
+  { fr: 'Série Ombre II',  en: 'Shadow Series II',  artiste: 'Mara Solenne',  prix: 800,  css: 'at2' },
+  { fr: 'Forêt Inversée',  en: 'Inverted Forest',   artiste: 'Mara Solenne',  prix: 1100, css: 'at3' },
+  { fr: 'Racines',         en: 'Roots',             artiste: 'Mara Solenne',  prix: 750,  css: 'at4' },
+  { fr: 'Amnésie Rose',    en: 'Pink Amnesia',      artiste: 'Kael Durocher', prix: 680,  css: 'at5' },
+  { fr: 'Violet Perdu',    en: 'Lost Violet',       artiste: 'Kael Durocher', prix: 900,  css: 'at6' },
+  { fr: 'Or Brûlé',        en: 'Burnt Gold',        artiste: 'Kael Durocher', prix: 1050, css: 'at7' },
+  { fr: 'Cyan Froid',      en: 'Cold Cyan',         artiste: 'Kael Durocher', prix: 820,  css: 'at8' }
+];
+let lbIdx = 0;
+
+function ouvrirLb(idx) {
+  lbIdx = idx;
+  majLb();
+  document.getElementById('lb').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function majLb() {
+  const d = ARTISTES_DATA[lbIdx];
+  const nom = langue === 'fr' ? d.fr : d.en;
+  document.getElementById('lb-image').className  = 'lb-image ' + d.css;
+  document.getElementById('lb-titre').textContent = nom;
+  document.getElementById('lb-artiste').textContent = d.artiste;
+  document.getElementById('lb-prix').textContent = d.prix + ' $ CAD';
+  const btn = document.getElementById('lb-acheter');
+  btn.textContent = langue === 'fr' ? 'Acheter cette œuvre' : 'Purchase this work';
+  btn.href = 'https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=votre@email.com'
+           + '&item_name=' + encodeURIComponent(nom + ' (' + d.artiste + ')')
+           + '&amount=' + d.prix + '&currency_code=CAD';
+}
+function navLb(dir) {
+  lbIdx = (lbIdx + dir + ARTISTES_DATA.length) % ARTISTES_DATA.length;
+  majLb();
+}
+function fermerLb() {
+  document.getElementById('lb').classList.remove('on');
+  document.body.style.overflow = '';
+}
+
+// ======================================================
+// MODALS LOKO
+// ======================================================
+function ouvrirModal(id) {
+  document.getElementById(id).classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function fermerModal(id) {
+  document.getElementById(id).classList.remove('on');
+  document.body.style.overflow = '';
+}
+// Fermer en cliquant l'overlay
+document.querySelectorAll('.modal-overlay, .lb-overlay').forEach(ov => {
+  ov.addEventListener('click', e => {
+    if (e.target === ov) {
+      ov.classList.remove('on');
+      document.body.style.overflow = '';
+    }
+  });
+});
+
+// ======================================================
+// FORMULAIRE
+// ======================================================
+function majCpt() {
+  const n = document.getElementById('f-msg').value.length;
+  const el = document.getElementById('cpt');
+  el.textContent = n + ' / 1000';
+  el.classList.toggle('rouge', n >= 950);
+}
+function envoyer() {
+  const nom   = document.getElementById('f-nom').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const msg   = document.getElementById('f-msg').value.trim();
+  const fr    = langue === 'fr';
+  if (!nom)                     { alert(fr ? 'Veuillez entrer votre nom.'          : 'Please enter your name.');          return; }
+  if (!email || !email.includes('@')) { alert(fr ? 'Veuillez entrer un courriel valide.' : 'Please enter a valid email.'); return; }
+  if (!msg)                     { alert(fr ? 'Veuillez écrire un message.'         : 'Please write a message.');           return; }
+  const sujet = encodeURIComponent((fr ? 'Message pour Loko — ' : 'Message for Loko — ') + nom);
+  const corps = encodeURIComponent('Nom / Name: ' + nom + '\nEmail: ' + email + '\n\nMessage:\n' + msg);
+  window.location.href = 'mailto:votre@email.com?subject=' + sujet + '&body=' + corps;
+  document.getElementById('contact-form').style.display = 'none';
+  document.getElementById('form-ok').style.display = 'block';
+}
+
+// ======================================================
+// TRADUCTIONS
+// ======================================================
+let langue = 'fr';
+const TRAD = {
+  fr: {
+    'nav-sub':       'Peintures originales',
+    'nav-oeuvres':   'Œuvres',
+    'nav-artiste':   'Artiste',
+    'nav-galerie':   'Galerie',
+    'nav-contact':   'Contact',
+    'hero-tag':      '✦ Peintures originales ✦ Uniques au monde ✦',
+    'h1a':           'obscur',
+    'h1b':           'révèle sa',
+    'h1c':           'lumière.',
+    'hero-sub':      "Des œuvres qui habitent les murs et hantent les esprits — chaque toile est un portail vers un univers qui n'existait pas avant.",
+    'hero-cta':      'Entrer dans la galerie',
+    'gal-h1':        'La',
+    'gal-h2':        'Collection',
+    'gal-sous':      "Chaque toile vit — cadre, lumières et peinture fusionnent en une œuvre unique qui s'anime.",
+    'o1-num':        'Œuvre 01',
+    'o1-sous':       'Acrylique · 60 × 143 cm · 2025',
+    'o1-sc':         "Tashkaya était l'orignal le plus majestueux de la forêt, mais chaque hiver, ses bois tombaient, et avec eux, son prestige. Un soir de pleine lune d'automne, le grand cervidé implorait les esprits de l'aider à garder son panache pour être admiré de tous, même l'hiver. Maskowan, un esprit malin et démon oublié, apparut devant Tashkaya. Il lui offrit un pacte : conserver ses bois pour l'éternité, été comme hiver, en échange d'un petit service qu'il devait respecter, sans quoi Tashkaya devrait lui donner son âme. Le grand orignal accepta sans hésiter. Maskowan lui avait donné des bois éternels. Ils ne tomberaient plus jamais, certes, mais ces bois deviendraient sa malédiction. L'ombre de ce marché cachait une horreur : il devait traquer les âmes perdues en forêt les soirs de pleine lune et les sodomiser, peu importe l'espèce, pour le plaisir sadique de Maskowan, sans quoi il perdrait son âme. Et Tashkaya, qui était le roi de la forêt, jalousé de tous, envié de tous, devint du jour au lendemain l'objet du dégoût de tous.",
+    'lbl-tech1':     'Technique',   'lbl-fmt1': 'Format', 'lbl-sup1': 'Support', 'lbl-dispo1': 'Disponibilité',
+    'o1-tech':       'Acrylique', 'o1-sup': 'Toile de coton recyclée', 'o1-dispo': '✦ Disponible',
+    'o1-devise':     'CAD · Livraison incluse au Québec', 'o1-achat': 'Acquérir',
+    'o2-num':        'Œuvre 02',
+    'o2-sous':       'Acrylique · 66 × 126 cm · 2026',
+    'o2-sc':         "Ragnar Skullbreaker régnait sur les terres du Nord comme une tempête de fer et de sang. Les corbeaux suivaient ses colonnes — jamais affamés, toujours repus. Mais l'orgueil est un ver qui mange de l'intérieur. Quand les guerres se taisaient, il saisissait sa tagelharpa — il était talentueux et innovateur, mais ce n'était pas assez, et tuait quiconque osait en jouer mieux que lui. Ragnar n'acceptait pas d'être deuxième. Ni au combat. Ni en musique. Le jour où une lame traître l'emporta, il se présenta au Valhalla, la tête haute. Odin lui tourna le dos. «Tu as tué par orgueil, pas pour la gloire. Les lâches n'entrent pas ici.» La déesse Hel l'attendait, souriante dans le rouge du feu. Elle lui forgea dans les profondeurs de Helheim un instrument qu'on appelle une guitare — noire comme le charbon, aux cordes tranchantes comme des rasoirs. Depuis ce jour, Ragnar joue de cette guitare alimentée par la foudre, jour et nuit, et ce pour l'éternité. Ses doigts saignent, les cordes hurlent, et les âmes damnées n'ont pas même la mort pour échapper à cette musique — la musique du diable que les mortels appellent, le death metal.",
+    'lbl-tech2':     'Technique',   'lbl-fmt2': 'Format', 'lbl-sup2': 'Support', 'lbl-dispo2': 'Disponibilité',
+    'o2-tech':       'Acrylique', 'o2-sup': 'Toile de récupération', 'o2-dispo': '✦ Disponible',
+    'o2-devise':     'CAD · Livraison incluse au Québec', 'o2-achat': 'Acquérir',
+    'ap-titre':      "L'artiste derrière le nom",
+    'ap-p1':      "Établi au Québec. Depuis toujours, Loko est habité par l'amour de la lumière et de toutes les couleurs, des feux d'artifice aux enseignes au néon de théâtre. Artiste québécois autodidacte, il puise dans cette imagination débordante que ses professeurs lui reprochaient étant jeune.",
+    'ap-p2':      "Sa peinture naît d'un scénario — étrange, audacieux, parfois franchement gore ou érotique — parce que pour lui, une œuvre sans histoire n'est qu'une image. Le standard et le politiquement correct n'ont pas leur place dans son univers. Loko conçoit pour chacune de ses œuvres un cadre fait main et un jeu de lumière qu'il programme lui-même. La lumière devient partie intégrante de la toile : elle la révèle, la transforme, lui donne vie. De cette dualité naît le nom de son univers : L'obscur révèle sa lumière. Loko travaille également à partir de vieilles toiles récupérées — pourquoi jeter quand on peut récupérer. Peinture, structure et lumière forment alors un tout indissociable.",
+    'ap-sig-lbl':    "Signature originale<br>de l'artiste",
+    'art-h1':        'Autres', 'art-h2': 'Artistes',
+    'art-sous':      "Des créateurs partageant le même souffle — présentés avec fierté.",
+    'a1-role':       "Peinture à l'huile · Montréal, Québec",
+    'a1-desc':       "Née à Paris, elle pose ses valises au Canada dans les années 70 et choisit d'y rester, charmée par les grands espaces et les muscle cars. Depuis sa retraite, chaque idée, chaque pensée, chaque inspiration se transforme en toile. Établie à Oka, elle peint les grands espaces de sa terre d'adoption sans jamais oublier son Paris natal.",
+    'a2-role':       "Techniques mixtes · Laval, Québec",
+    'a2-desc':       "Kael combine la peinture acrylique, le collage et l'encre de chine pour créer des univers qui parlent de mémoire collective et de perte. Ses tons sourds cachent toujours un détail incandescent qu'on découvre en s'approchant.",
+    'lb0': 'Série Ombre I',  'lb1': 'Série Ombre II', 'lb2': 'Forêt Inversée', 'lb3': 'Racines',
+    'lb4': 'Amnésie Rose',   'lb5': 'Violet Perdu',   'lb6': 'Or Brûlé',       'lb7': 'Cyan Froid',
+    't1m0': 'Vidéo 1', 't1m1': 'Vidéo 2', 't2m0': 'Vidéo 1', 't2m1': 'Vidéo 2',
+    'ct-h1':         'Une œuvre vous', 'ct-h2': ' appelle',
+    'ct-sub':        "Commandes personnalisées acceptées. Écrivez à Loko directement — chaque message reçoit une réponse.",
+    'lbl-nom':       'Votre nom', 'lbl-email': 'Courriel', 'lbl-msg': 'Votre message',
+    'btn-envoyer':   'Envoyer le message',
+    'form-ok':       "Message envoyé — merci. Loko vous répondra sous peu.",
+    'ft-copy':       '© 2025 — Loko · Saint-Eustache, Québec',
+    'ft-sub':        'Toutes les œuvres sont originales et uniques',
+    'm1-sous':       'Acrylique · 60 × 143 cm',
+    'm1-body':       "Pièce unique signée par Loko. Certificat d'authenticité inclus. Livraison gratuite au Québec.",
+    'm1-btn':        'Payer avec PayPal',
+    'm2-sous':       'Acrylique · 66 × 126 cm',
+    'm2-body':       "Pièce unique signée par Loko. Certificat d'authenticité inclus. Livraison gratuite au Québec.",
+    'm2-btn':        'Payer avec PayPal',
+    'ph-nom':        'Marie Tremblay', 'ph-email': 'marie@exemple.com',
+    'ph-msg':        "Parlez-moi de la toile qui vous intéresse…"
+  },
+  en: {
+    'nav-sub':       'Original paintings',
+    'nav-oeuvres':   'Works',
+    'nav-artiste':   'Artist',
+    'nav-galerie':   'Gallery',
+    'nav-contact':   'Contact',
+    'hero-tag':      '✦ Original paintings ✦ One of a kind ✦',
+    'h1a':           'Darkness',
+    'h1b':           'reveals its',
+    'h1c':           'light.',
+    'hero-sub':      "Works that inhabit walls and haunt minds — each painting is a portal to a world that didn't exist before.",
+    'hero-cta':      'Enter the gallery',
+    'gal-h1':        'The',
+    'gal-h2':        'Collection',
+    'gal-sous':      "Each painting lives — frame, lights and paint merge into a unique work that comes alive.",
+    'o1-num':        'Work 01',
+    'o1-sous':       'Acrylic · 60 × 143 cm · 2025',
+    'o1-sc':         "Tashkaya was the most majestic moose in the forest, but every winter, his antlers fell, and with them, his prestige. One autumn full moon night, the great cervid implored the spirits to help him keep his rack to be admired by all, even in winter. Maskowan, a malevolent spirit and forgotten demon, appeared before Tashkaya. He offered him a pact: to keep his antlers for eternity, summer and winter alike, in exchange for a small service he had to honor, or else Tashkaya would have to give him his soul. The great moose accepted without hesitation. Maskowan had given him eternal antlers. They would never fall again, true, but these antlers would become his curse. The shadow of this bargain concealed a horror: he had to hunt down lost souls in the forest on full moon nights and sodomize them, regardless of species, for Maskowan's sadistic pleasure, or else he would lose his soul. And Tashkaya, who was the king of the forest, envied by all, admired by all, became overnight the object of everyone's disgust.",
+    'lbl-tech1':     'Medium',   'lbl-fmt1': 'Size', 'lbl-sup1': 'Support', 'lbl-dispo1': 'Availability',
+    'o1-tech':       'Acrylic', 'o1-sup': 'Recycled cotton canvas', 'o1-dispo': '✦ Available',
+    'o1-devise':     'CAD · Free shipping in Quebec', 'o1-achat': 'Purchase',
+    'o2-num':        'Work 02',
+    'o2-sous':       'Acrylic · 66 × 126 cm · 2026',
+    'o2-sc':         "Ragnar Skullbreaker ruled the lands of the North like a storm of iron and blood. Ravens followed his columns — never hungry, always fed. But pride is a worm that eats from within. When the wars fell silent, he would seize his tagelharpa — he was talented and innovative, but it was never enough, and he killed anyone who dared play it better than him. Ragnar refused to be second. Not in battle. Not in music. The day a treacherous blade took him, he stood before the gates of Valhalla, head held high. Odin turned his back. «You killed out of pride, not for glory. Cowards do not enter here.» The goddess Hel waited for him, smiling in the red of the fire. She forged in the depths of Helheim an instrument they call a guitar — black as charcoal, its strings sharp as razors. Since that day, Ragnar plays this lightning-powered guitar, day and night, for all eternity. His fingers bleed, the strings wail, and the damned souls around him have not even death to escape this music — the devil's music that mortals call, death metal.",
+    'lbl-tech2':     'Medium',   'lbl-fmt2': 'Size', 'lbl-sup2': 'Support', 'lbl-dispo2': 'Availability',
+    'o2-tech':       'Acrylic', 'o2-sup': 'Reclaimed canvas', 'o2-dispo': '✦ Available',
+    'o2-devise':     'CAD · Free shipping in Quebec', 'o2-achat': 'Purchase',
+    'ap-titre':      'The artist behind the name',
+    'ap-p1':      "Based in Quebec. Loko has always been drawn to light and colour in all its forms — from fireworks to neon theatre signs. A self-taught Quebec artist, he draws from the boundless imagination his teachers once held against him.",
+    'ap-p2':      "His paintings begin with a scenario — strange, bold, sometimes outright gore or erotic — because for him, a work without a story is just an image. The standard and the politically correct have no place in his universe. Loko handcrafts a frame and programs a custom lighting system for each of his works. Light becomes part of the canvas itself: it reveals it, transforms it, brings it to life. From this duality comes the name of his universe: Darkness reveals its light. He also works from reclaimed canvases — why throw away when you can recover. Paint, structure and light form an inseparable whole.",
+    'ap-sig-lbl':    "Artist's original<br>signature",
+    'art-h1':        'Other', 'art-h2': 'Artists',
+    'art-sous':      "Fellow creators sharing the same breath — presented with pride.",
+    'a1-role':       'Oil painting · Montreal, Quebec',
+    'a1-desc':       "Born in Paris, she settled in Canada in the 70s and chose to stay, charmed by wide open spaces and muscle cars. Since retiring, every idea, every thought, every inspiration becomes a painting. Based in Oka, she captures the vast landscapes of her adopted homeland without ever forgetting her native Paris.",
+    'a2-role':       'Mixed media · Laval, Quebec',
+    'a2-desc':       "Kael combines acrylic paint, collage and India ink to create worlds that speak of collective memory and loss. His muted tones always conceal an incandescent detail discovered only up close.",
+    'lb0': 'Shadow Series I', 'lb1': 'Shadow Series II', 'lb2': 'Inverted Forest', 'lb3': 'Roots',
+    'lb4': 'Pink Amnesia',    'lb5': 'Lost Violet',      'lb6': 'Burnt Gold',      'lb7': 'Cold Cyan',
+    't1m0': 'Video 1', 't1m1': 'Video 2', 't2m0': 'Video 1', 't2m1': 'Video 2',
+    'ct-h1':         'A work is', 'ct-h2': ' calling you',
+    'ct-sub':        "Custom commissions accepted. Write to Loko directly — every message gets a reply.",
+    'lbl-nom':       'Your name', 'lbl-email': 'Email', 'lbl-msg': 'Your message',
+    'btn-envoyer':   'Send message',
+    'form-ok':       "Message sent — thank you. Loko will reply shortly.",
+    'ft-copy':       '© 2025 — Loko · Saint-Eustache, Quebec',
+    'ft-sub':        'All works are original and unique',
+    'm1-sous':       'Acrylic · 60 × 143 cm',
+    'm1-body':       "Unique piece signed by Loko. Certificate of authenticity included. Free shipping in Quebec.",
+    'm1-btn':        'Pay with PayPal',
+    'm2-sous':       'Acrylic · 66 × 126 cm',
+    'm2-body':       "Unique piece signed by Loko. Certificate of authenticity included. Free shipping in Quebec.",
+    'm2-btn':        'Pay with PayPal',
+    'ph-nom':        'Marie Tremblay', 'ph-email': 'marie@example.com',
+    'ph-msg':        "Tell me about the work you're interested in…"
+  }
+};
+
+// Map : clé TRAD → id HTML (préfixé par t-)
+const ID_MAP = {
+  'nav-sub':    't-nav-sub',
+  'nav-oeuvres':'t-nav-oeuvres', 'nav-artiste':'t-nav-artiste',
+  'nav-galerie':'t-nav-galerie', 'nav-contact':'t-nav-contact',
+  'hero-tag':   't-hero-tag',
+  'h1a':'t-h1a', 'h1b':'t-h1b', 'h1c':'t-h1c',
+  'hero-sub':   't-hero-sub',
+  'hero-cta':   't-hero-cta',
+  'gal-h1':'t-gal-h1', 'gal-h2':'t-gal-h2', 'gal-sous':'t-gal-sous',
+  'o1-num':'t-o1-num', 'o1-sous':'t-o1-sous', 'o1-sc':'t-o1-sc',
+  'lbl-tech1':'t-lbl-tech1','lbl-fmt1':'t-lbl-fmt1','lbl-sup1':'t-lbl-sup1','lbl-dispo1':'t-lbl-dispo1',
+  'o1-tech':'t-o1-tech','o1-sup':'t-o1-sup','o1-dispo':'t-o1-dispo',
+  'o1-devise':'t-o1-devise','o1-achat':'t-o1-achat',
+  'o2-num':'t-o2-num', 'o2-sous':'t-o2-sous', 'o2-sc':'t-o2-sc',
+  'lbl-tech2':'t-lbl-tech2','lbl-fmt2':'t-lbl-fmt2','lbl-sup2':'t-lbl-sup2','lbl-dispo2':'t-lbl-dispo2',
+  'o2-tech':'t-o2-tech','o2-sup':'t-o2-sup','o2-dispo':'t-o2-dispo',
+  'o2-devise':'t-o2-devise','o2-achat':'t-o2-achat',
+  'ap-titre':'t-ap-titre','ap-p1':'t-ap-p1','ap-p2':'t-ap-p2',
+  'ap-sig-lbl':'t-ap-sig-lbl',
+  'art-h1':'t-art-h1','art-h2':'t-art-h2','art-sous':'t-art-sous',
+  'a1-role':'t-a1-role','a1-desc':'t-a1-desc',
+  'a2-role':'t-a2-role','a2-desc':'t-a2-desc',
+  'lb0':'t-lb0','lb1':'t-lb1','lb2':'t-lb2','lb3':'t-lb3',
+  'lb4':'t-lb4','lb5':'t-lb5','lb6':'t-lb6','lb7':'t-lb7',
+  't1m0':'t-t1m0','t1m1':'t-t1m1','t2m0':'t-t2m0','t2m1':'t-t2m1',
+  'ct-h1':'t-ct-h1','ct-h2':'t-ct-h2','ct-sub':'t-ct-sub',
+  'lbl-nom':'t-lbl-nom','lbl-email':'t-lbl-email','lbl-msg':'t-lbl-msg',
+  'btn-envoyer':'t-btn-envoyer',
+  'form-ok':'t-form-ok',
+  'ft-copy':'t-ft-copy','ft-sub':'t-ft-sub',
+  'm1-sous':'t-m1-sous','m1-body':'t-m1-body','m1-btn':'t-m1-btn',
+  'm2-sous':'t-m2-sous','m2-body':'t-m2-body','m2-btn':'t-m2-btn'
+};
+
+function setLang(l) {
+  langue = l;
+  // Prefix L' seulement en français
+  const prefix = document.getElementById('t-h1-prefix');
+  if (prefix) prefix.style.display = l === 'fr' ? '' : 'none';
+  // Boutons actifs
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('actif', b.textContent.toLowerCase() === l);
+  });
+  const t = TRAD[l];
+  // Mettre à jour tous les éléments
+  Object.keys(ID_MAP).forEach(key => {
+    const el = document.getElementById(ID_MAP[key]);
+    if (!el) return;
+    const val = t[key];
+    if (val === undefined) return;
+    // innerHTML pour les clés avec <br>
+    if (key === 'ap-sig-lbl') { el.innerHTML = val; return; }
+    el.textContent = val;
+  });
+  // Placeholders
+  document.getElementById('f-nom').placeholder   = t['ph-nom'];
+  document.getElementById('f-email').placeholder = t['ph-email'];
+  document.getElementById('f-msg').placeholder   = t['ph-msg'];
+  // Mettre à jour lightbox si ouverte
+  if (document.getElementById('lb').classList.contains('on')) majLb();
+}
+
+// ======================================================
+// CLAVIER
+// ======================================================
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal-overlay.on, .lb-overlay.on').forEach(el => {
+      el.classList.remove('on');
+      document.body.style.overflow = '';
+    });
+  }
+  if (e.key === 'ArrowLeft')  navLb(-1);
+  if (e.key === 'ArrowRight') navLb(1);
+});
+</script>
+</body>
+</html>
